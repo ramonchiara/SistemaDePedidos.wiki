@@ -1,8 +1,8 @@
 Vamos estudar:
 
 ## Git
-* <Git - Desafio 1>
-* <Git - Desafio 2>
+* [[Git - Desafio 1]]
+* [[Git - Desafio 2]]
 
 ## Java
 * <Java - Desafio 1>
