@@ -5,6 +5,6 @@ Vamos estudar:
 * [[Git - Desafio 2]]
 
 ## Java
-* <Java - Desafio 1>
-* <Java - Desafio 2>
-* <Java - Desafio 3>
+* [[Java - Desafio 1]]
+* [[Java - Desafio 2]]
+* [[Java - Desafio 3]]
