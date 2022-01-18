@@ -1,7 +1,7 @@
 Vamos estudar:
 
 ## Git
-* Git1
+* [Git - Desafio 1]
 * Git2
 
 ## Java
